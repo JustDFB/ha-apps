@@ -1,5 +1,5 @@
 name: NexoTV
-version: "3.6.0"
+version: "3.6.0.1"
 slug: nexotv
 description: Self hosted NexoTV live TV addon for Stremio and Nuvio
 url: https://github.com/joaosavi/nexotv

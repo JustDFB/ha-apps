@@ -1,0 +1,1181 @@
+{
+ "categories": [
+  {
+   "name": "AU| AUSTRALIA",
+   "groups": [
+    "AU| AUSTRALIA"
+   ]
+  },
+  {
+   "name": "AU| 9NOW RAW",
+   "groups": [
+    "AU| 9NOW ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "AU| ESPN PLAY PPV",
+   "groups": [
+    "AU| ESPN PLAY PPV"
+   ]
+  },
+  {
+   "name": "AU| OPTUS PPV",
+   "groups": [
+    "AU| OPTUS PPV"
+   ]
+  },
+  {
+   "name": "AU| NRL TV PPV",
+   "groups": [
+    "AU| NRL TV PPV"
+   ]
+  },
+  {
+   "name": "AU| STAN PPV",
+   "groups": [
+    "AU| STAN PPV"
+   ]
+  },
+  {
+   "name": "AU| AFL PPV",
+   "groups": [
+    "AU| AFL PPV"
+   ]
+  },
+  {
+   "name": "AU| PRIME RAW 60fps",
+   "groups": [
+    "AU| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "NZ| NEW ZEALAND RAW",
+   "groups": [
+    "NZ| NEW ZEALAND ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "NZ| SKY SPORTS HD",
+   "groups": [
+    "NZ| SKY SPORTS ᴴᴰ"
+   ]
+  },
+  {
+   "name": "NZ| SKY SPORT RAW",
+   "groups": [
+    "NZ| SKY SPORT ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| PRIME RAW 60fps",
+   "groups": [
+    "UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "UK| GENERAL HD/RAW",
+   "groups": [
+    "UK| GENERAL ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| GENERAL hevc",
+   "groups": [
+    "UK| GENERAL ʰᵉᵛᶜ"
+   ]
+  },
+  {
+   "name": "UK| BBC IPLAYER RAW",
+   "groups": [
+    "UK| BBC IPLAYER ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| ITV X VIP",
+   "groups": [
+    "UK| ITV X VIP"
+   ]
+  },
+  {
+   "name": "UK| NEWS HD/RAW",
+   "groups": [
+    "UK| NEWS ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| NEWS hevc",
+   "groups": [
+    "UK| NEWS ʰᵉᵛᶜ"
+   ]
+  },
+  {
+   "name": "UK| SKY CINEMA HD/RAW",
+   "groups": [
+    "UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| SKY CINEMA hevc",
+   "groups": [
+    "UK| SKY CINEMA ʰᵉᵛᶜ"
+   ]
+  },
+  {
+   "name": "UK| CINE PRO 4K",
+   "groups": [
+    "UK| CINE PRO 4K"
+   ]
+  },
+  {
+   "name": "UK| 24/7 HD/RAW",
+   "groups": [
+    "UK| 24/7 ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| SKY STORE RAW",
+   "groups": [
+    "UK| SKY STORE ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| SKY MIX SERIES RAW",
+   "groups": [
+    "UK| SKY MIX SERIES ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| SKY MIX DOCS RAW",
+   "groups": [
+    "UK| SKY MIX DOCS ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| BBC IPLAYER SERIES RAW",
+   "groups": [
+    "UK| BBC IPLAYER SERIES ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| APPLE TV+ SERIES RAW",
+   "groups": [
+    "UK| APPLE TV+ SERIES ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| PRIME VIDEO SERIES RAW",
+   "groups": [
+    "UK| PRIME VIDEO SERIES ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| NETFLIX ORIGINAL RAW",
+   "groups": [
+    "UK| NETFLIX ORIGINAL ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| REALITY SHOW TV RAW",
+   "groups": [
+    "UK| REALITY SHOW TV ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| SOCCER REPLAY RAW",
+   "groups": [
+    "UK| SOCCER REPLAY ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| MUSIC HD/RAW",
+   "groups": [
+    "UK| MUSIC ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| MC VIDEO HD",
+   "groups": [
+    "UK| MC VIDEO ᴴᴰ"
+   ]
+  },
+  {
+   "name": "UK| DISCOVERY+ HD/RAW",
+   "groups": [
+    "UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| DOCUMENTARY HD/RAW",
+   "groups": [
+    "UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| DOCUMENTARY hevc",
+   "groups": [
+    "UK| DOCUMENTARY ʰᵉᵛᶜ"
+   ]
+  },
+  {
+   "name": "UK| KIDS HD/RAW",
+   "groups": [
+    "UK| KIDS ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| KIDS hevc",
+   "groups": [
+    "UK| KIDS ʰᵉᵛᶜ"
+   ]
+  },
+  {
+   "name": "UK| NOW TV ENTERTAINMENT HD/RAW",
+   "groups": [
+    "UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| NOW TV SPORT HD/RAW",
+   "groups": [
+    "UK| NOW TV SPORT ᴴᴰ/ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| NOW TV SPORT UHD 3840P",
+   "groups": [
+    "UK| NOW TV SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ"
+   ]
+  },
+  {
+   "name": "UK| SKY SPORT+ PPV RAW",
+   "groups": [
+    "UK| SKY SPORT+ PPV ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| TNT SPORT EVENT",
+   "groups": [
+    "UK| TNT SPORT EVENT"
+   ]
+  },
+  {
+   "name": "UK| TNT SPORT HD VIP",
+   "groups": [
+    "UK| TNT SPORT ᴴᴰ ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "UK| TNT SPORT SD VIP",
+   "groups": [
+    "UK| TNT SPORT SD ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "UK| TNT SPORT RAW VIP DOLBy AUDIO",
+   "groups": [
+    "UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ"
+   ]
+  },
+  {
+   "name": "UK| SPORT HD VIP",
+   "groups": [
+    "UK| SPORT ᴴᴰ ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "UK| SPORT SD VIP",
+   "groups": [
+    "UK| SPORT SD ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "UK| SPORT RAW VIP DOLBy AUDIO",
+   "groups": [
+    "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ"
+   ]
+  },
+  {
+   "name": "UK| SPORT HD",
+   "groups": [
+    "UK| SPORT ᴴᴰ"
+   ]
+  },
+  {
+   "name": "UK| SPORT SD",
+   "groups": [
+    "UK| SPORT SD"
+   ]
+  },
+  {
+   "name": "UK| SPORT RAW",
+   "groups": [
+    "UK| SPORT ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "UK| SPORT hevc",
+   "groups": [
+    "UK| SPORT ʰᵉᵛᶜ"
+   ]
+  },
+  {
+   "name": "UK| LIVE FOOTBALL PPV",
+   "groups": [
+    "UK| LIVE FOOTBALL PPV"
+   ]
+  },
+  {
+   "name": "UK| NATIONAL LEAGUE PPV",
+   "groups": [
+    "UK| NATIONAL LEAGUE PPV"
+   ]
+  },
+  {
+   "name": "UK| CHAMPIONSHIP PPV",
+   "groups": [
+    "UK| CHAMPIONSHIP PPV"
+   ]
+  },
+  {
+   "name": "UK| LEAGUE ONE PPV",
+   "groups": [
+    "UK| LEAGUE ONE PPV"
+   ]
+  },
+  {
+   "name": "UK| LEAGUE TWO PPV",
+   "groups": [
+    "UK| LEAGUE TWO PPV"
+   ]
+  },
+  {
+   "name": "UK| DAZN PPV VIP",
+   "groups": [
+    "UK| DAZN PPV VIP"
+   ]
+  },
+  {
+   "name": "UK| DAZN PPV",
+   "groups": [
+    "UK| DAZN PPV"
+   ]
+  },
+  {
+   "name": "UK| VIDIO EPL PPV",
+   "groups": [
+    "UK| VIDIO EPL PPV"
+   ]
+  },
+  {
+   "name": "UK| EPL PREMIER LEAGUE PPV",
+   "groups": [
+    "UK| EPL PREMIER LEAGUE PPV"
+   ]
+  },
+  {
+   "name": "UK| EPL PREMIER LEAGUE PPV VIP",
+   "groups": [
+    "UK| EPL PREMIER LEAGUE PPV VIP"
+   ]
+  },
+  {
+   "name": "UK| SPFL/SCOTTISH PPV",
+   "groups": [
+    "UK| SPFL/SCOTTISH PPV"
+   ]
+  },
+  {
+   "name": "UK| SUPER LEAGUE PLUS PPV",
+   "groups": [
+    "UK| SUPER LEAGUE PLUS PPV"
+   ]
+  },
+  {
+   "name": "UK| LA LIGA TEAM PPV",
+   "groups": [
+    "UK| LA LIGA TEAM PPV"
+   ]
+  },
+  {
+   "name": "UK| LIGUE 1 PPV",
+   "groups": [
+    "UK| LIGUE 1 PPV"
+   ]
+  },
+  {
+   "name": "UK| SERIE A TEAM PPV",
+   "groups": [
+    "UK| SERIE A TEAM PPV"
+   ]
+  },
+  {
+   "name": "UK| HUB PREMIER PPV",
+   "groups": [
+    "UK| HUB PREMIER PPV"
+   ]
+  },
+  {
+   "name": "UK| UEFA PPV",
+   "groups": [
+    "UK| UEFA PPV"
+   ]
+  },
+  {
+   "name": "UK| EU GAME PASS PPV",
+   "groups": [
+    "UK| EU GAME PASS PPV"
+   ]
+  },
+  {
+   "name": "UK| FORMULA 1 PPV",
+   "groups": [
+    "UK| FORMULA 1 PPV"
+   ]
+  },
+  {
+   "name": "UK| TT RACES PPV",
+   "groups": [
+    "UK| TT RACES PPV"
+   ]
+  },
+  {
+   "name": "UK| SCOTTISH CUP PPV",
+   "groups": [
+    "UK| SCOTTISH CUP PPV"
+   ]
+  },
+  {
+   "name": "UK| PDC BOARD PPV",
+   "groups": [
+    "UK| PDC BOARD PPV"
+   ]
+  },
+  {
+   "name": "UK| PPV EVENT",
+   "groups": [
+    "UK| PPV EVENT"
+   ]
+  },
+  {
+   "name": "UK| UFC PPV",
+   "groups": [
+    "UK| UFC PPV"
+   ]
+  },
+  {
+   "name": "UK| ESPN+ PPV",
+   "groups": [
+    "UK| ESPN+ PPV"
+   ]
+  },
+  {
+   "name": "UK| FA PLAYER PPV",
+   "groups": [
+    "UK| FA PLAYER PPV"
+   ]
+  },
+  {
+   "name": "UK| TRILLER TV PPV",
+   "groups": [
+    "UK| TRILLER TV PPV"
+   ]
+  },
+  {
+   "name": "UK| FLORUGBY PPV",
+   "groups": [
+    "UK| FLORUGBY PPV"
+   ]
+  },
+  {
+   "name": "UK| RALLY PPV",
+   "groups": [
+    "UK| RALLY PPV"
+   ]
+  },
+  {
+   "name": "UK| MONO MAX PPV",
+   "groups": [
+    "UK| MONO MAX PPV"
+   ]
+  },
+  {
+   "name": "UK| MXGP PPV",
+   "groups": [
+    "UK| MXGP PPV"
+   ]
+  },
+  {
+   "name": "UK| VOLLEY BALL WORLD PPV",
+   "groups": [
+    "UK| VOLLEY BALL WORLD PPV"
+   ]
+  },
+  {
+   "name": "UK| AMAZON PRIME PPV",
+   "groups": [
+    "UK| AMAZON PRIME PPV"
+   ]
+  },
+  {
+   "name": "UK| ULTIMATE POOL PPV",
+   "groups": [
+    "UK| ULTIMATE POOL PPV"
+   ]
+  },
+  {
+   "name": "UK| NETFLIX PPV",
+   "groups": [
+    "UK| NETFLIX PPV"
+   ]
+  },
+  {
+   "name": "UK| PPV EVENT (BK)",
+   "groups": [
+    "UK| PPV EVENT ⁽ᴮᴷ⁾"
+   ]
+  },
+  {
+   "name": "UK| APPLE TV F1 PPV",
+   "groups": [
+    "UK| APPLE TV F1 PPV"
+   ]
+  },
+  {
+   "name": "UK| BBC STREAM PPV",
+   "groups": [
+    "UK| BBC STREAM PPV"
+   ]
+  },
+  {
+   "name": "UK| PSF PPV",
+   "groups": [
+    "UK| PSF PPV"
+   ]
+  },
+  {
+   "name": "UK| CYMRU FOOTBALL PPV",
+   "groups": [
+    "UK| CYMRU FOOTBALL PPV"
+   ]
+  },
+  {
+   "name": "UK| PREMIER LEAGUE+ PPV",
+   "groups": [
+    "UK| PREMIER LEAGUE+ PPV"
+   ]
+  },
+  {
+   "name": "US| PRIME RAW 60fps",
+   "groups": [
+    "US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| TUBI RAW 60fps",
+   "groups": [
+    "US| TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| PEACOCK RAW 60fps",
+   "groups": [
+    "US| PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| ENTERTAINMENT HD/RAW 60fps",
+   "groups": [
+    "US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| SPECTRUM NETWORK HD/RAW 60fps",
+   "groups": [
+    "US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| NEWS HD/RAW 60fps",
+   "groups": [
+    "US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| MOVIES HD/RAW 60fps",
+   "groups": [
+    "US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 ONEPLAY RAW",
+   "groups": [
+    "US| 24/7 ONEPLAY ᴿᴬᵂ"
+   ]
+  },
+  {
+   "name": "US| PARAMOUNT+ ORIGINAL RAW 60fps",
+   "groups": [
+    "US| PARAMOUNT+ ORIGINAL ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| HULU NETWORK RAW 60fps",
+   "groups": [
+    "US| ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| DISNEY+ NETWORK RAW 60fps",
+   "groups": [
+    "US| DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| PEACOCK NETWORK RAW 60fps",
+   "groups": [
+    "US| PEACOCK NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| HBO MAX NETWORK RAW 60fps",
+   "groups": [
+    "US| HBO MAX NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| CINEMANIA HOLLYWOOD RAW 60fps",
+   "groups": [
+    "US| CINEMANIA HOLLYWOOD ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| CINEMA TV SHOWS HD/RAW 60fps",
+   "groups": [
+    "US| CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| ROKU RAW 60fps",
+   "groups": [
+    "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 PPV RAW 60fps",
+   "groups": [
+    "US| 24/7 PPV ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| KIDS HD/RAW 60fps",
+   "groups": [
+    "US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| FOX HD/RAW 60fps",
+   "groups": [
+    "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| MIAMI HD/RAW 60fps",
+   "groups": [
+    "US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| CW HD/RAW 60fps",
+   "groups": [
+    "US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| CBS HD/RAW 60fps",
+   "groups": [
+    "US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| NBC HD/RAW 60fps",
+   "groups": [
+    "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| ABC HD/RAW 60fps",
+   "groups": [
+    "US| ABC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| SPORT HD/RAW 60fps",
+   "groups": [
+    "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| THE MASTERS PPV",
+   "groups": [
+    "US| THE MASTERS PPV"
+   ]
+  },
+  {
+   "name": "US| PPV EVENT",
+   "groups": [
+    "US| PPV EVENT"
+   ]
+  },
+  {
+   "name": "US| UFC PPV",
+   "groups": [
+    "US| UFC PPV"
+   ]
+  },
+  {
+   "name": "US| BALLY SPORTS PPV",
+   "groups": [
+    "US| BALLY SPORTS PPV"
+   ]
+  },
+  {
+   "name": "US| FIFA+ PPV",
+   "groups": [
+    "US| FIFA+ PPV"
+   ]
+  },
+  {
+   "name": "US| UEFA PPV",
+   "groups": [
+    "US| UEFA PPV"
+   ]
+  },
+  {
+   "name": "US| MLS PPV VIP",
+   "groups": [
+    "US| MLS PPV VIP"
+   ]
+  },
+  {
+   "name": "US| MLS PPV",
+   "groups": [
+    "US| MLS PPV"
+   ]
+  },
+  {
+   "name": "US| NFL PPV",
+   "groups": [
+    "US| NFL PPV"
+   ]
+  },
+  {
+   "name": "US| NFL REPLAY",
+   "groups": [
+    "US| NFL REPLAY"
+   ]
+  },
+  {
+   "name": "US| VIAPLAY NHL PPV",
+   "groups": [
+    "US| VIAPLAY NHL PPV"
+   ]
+  },
+  {
+   "name": "US| NHL PPV",
+   "groups": [
+    "US| NHL PPV"
+   ]
+  },
+  {
+   "name": "US| NHL TEAM PPV",
+   "groups": [
+    "US| NHL TEAM PPV"
+   ]
+  },
+  {
+   "name": "US| NHL REPLAY",
+   "groups": [
+    "US| NHL REPLAY"
+   ]
+  },
+  {
+   "name": "US| MILB PPV",
+   "groups": [
+    "US| MILB PPV"
+   ]
+  },
+  {
+   "name": "US| MLB PPV",
+   "groups": [
+    "US| MLB PPV"
+   ]
+  },
+  {
+   "name": "US| MLB TEAM PPV",
+   "groups": [
+    "US| MLB TEAM PPV"
+   ]
+  },
+  {
+   "name": "US| WNBA PPV",
+   "groups": [
+    "US| WNBA PPV"
+   ]
+  },
+  {
+   "name": "US| NBA PPV",
+   "groups": [
+    "US| NBA PPV"
+   ]
+  },
+  {
+   "name": "US| NBA TEAM PPV",
+   "groups": [
+    "US| NBA TEAM PPV"
+   ]
+  },
+  {
+   "name": "US| PEACOCK PPV",
+   "groups": [
+    "US| PEACOCK PPV"
+   ]
+  },
+  {
+   "name": "US| B/R MAX SPORTS PPV",
+   "groups": [
+    "US| B/R MAX SPORTS PPV"
+   ]
+  },
+  {
+   "name": "US| NCAAF PPV",
+   "groups": [
+    "US| NCAAF PPV"
+   ]
+  },
+  {
+   "name": "US| NCAAB PPV",
+   "groups": [
+    "US| NCAAB PPV"
+   ]
+  },
+  {
+   "name": "US| RUGBY PPV",
+   "groups": [
+    "US| RUGBY PPV"
+   ]
+  },
+  {
+   "name": "US| MAX PPV VIP",
+   "groups": [
+    "US| MAX PPV ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "US| MAX PPV",
+   "groups": [
+    "US| MAX PPV"
+   ]
+  },
+  {
+   "name": "US| STAN PPV",
+   "groups": [
+    "US| STAN PPV"
+   ]
+  },
+  {
+   "name": "US| ESPN+ PPV VIP",
+   "groups": [
+    "US| ESPN+ PPV ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "US| MATCHROOM PPV",
+   "groups": [
+    "US| MATCHROOM PPV"
+   ]
+  },
+  {
+   "name": "US| FLO VIP PPV",
+   "groups": [
+    "US| FLO ⱽᴵᴾ PPV"
+   ]
+  },
+  {
+   "name": "US| FLO COLLEGE PPV",
+   "groups": [
+    "US| FLO COLLEGE PPV"
+   ]
+  },
+  {
+   "name": "US| FLO RACING PPV",
+   "groups": [
+    "US| FLO RACING PPV"
+   ]
+  },
+  {
+   "name": "US| FLO SPORTS PPV",
+   "groups": [
+    "US| FLO SPORTS PPV"
+   ]
+  },
+  {
+   "name": "US| SUPERCROSS PPV",
+   "groups": [
+    "US| SUPERCROSS PPV"
+   ]
+  },
+  {
+   "name": "US| DIRTVISION PPV",
+   "groups": [
+    "US| DIRTVISION PPV"
+   ]
+  },
+  {
+   "name": "US| TENNIS PPV",
+   "groups": [
+    "US| TENNIS PPV"
+   ]
+  },
+  {
+   "name": "US| PARAMOUNT+ PPV",
+   "groups": [
+    "US| PARAMOUNT+ PPV"
+   ]
+  },
+  {
+   "name": "US| GOLF PPV",
+   "groups": [
+    "US| GOLF PPV"
+   ]
+  },
+  {
+   "name": "US| NETFLIX ON AIR RAW 60fps",
+   "groups": [
+    "US| NETFLIX ON AIR ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 MOVIES/ACTORS RAW 60fps",
+   "groups": [
+    "US| 24/7 MOVIES/ACTORS ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 ACTION/ADVENTURE RAW 60fps",
+   "groups": [
+    "US| 24/7 ACTION/ADVENTURE ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 CLASSIC SHOWS RAW 60fps",
+   "groups": [
+    "US| 24/7 CLASSIC SHOWS ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 REALITY RAW 60fps",
+   "groups": [
+    "US| 24/7 REALITY ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 COMEDY RAW 60fps",
+   "groups": [
+    "US| 24/7 COMEDY ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 CRIME RAW 60fps",
+   "groups": [
+    "US| 24/7 CRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 CARTOON RAW 60fps",
+   "groups": [
+    "US| 24/7 CARTOON ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 KIDS/FAMILY RAW 60fps",
+   "groups": [
+    "US| 24/7 KIDS/FAMILY ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| ESPN+ PPV",
+   "groups": [
+    "US| ESPN+ PPV"
+   ]
+  },
+  {
+   "name": "US| NFHS PPV",
+   "groups": [
+    "US| NFHS PPV"
+   ]
+  },
+  {
+   "name": "US| NBA PASS PPV 8K",
+   "groups": [
+    "US| NBA PASS PPV ⁸ᴷ"
+   ]
+  },
+  {
+   "name": "US| NETFLIX PPV",
+   "groups": [
+    "US| NETFLIX PPV"
+   ]
+  },
+  {
+   "name": "US| PEACOCK PPV VIP",
+   "groups": [
+    "US| PEACOCK PPV ⱽᴵᴾ"
+   ]
+  },
+  {
+   "name": "US| 24/7 PRIME VIDEO RAW 60fps",
+   "groups": [
+    "US| 24/7 PRIME VIDEO ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| 24/7 DISNEY+ RAW 60fps",
+   "groups": [
+    "US| 24/7 DISNEY+ ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| PPV EVENT (BK)",
+   "groups": [
+    "US| PPV EVENT ⁽ᴮᴷ⁾"
+   ]
+  },
+  {
+   "name": "US| APPLE TV F1 PPV",
+   "groups": [
+    "US| APPLE TV F1 PPV"
+   ]
+  },
+  {
+   "name": "US| MLS PPV (BK)",
+   "groups": [
+    "US| MLS PPV ⁽ᴮᴷ⁾"
+   ]
+  },
+  {
+   "name": "US| MILB PPV (BK)",
+   "groups": [
+    "US| MILB PPV ⁽ᴮᴷ⁾"
+   ]
+  },
+  {
+   "name": "US| WNBA PPV (BK)",
+   "groups": [
+    "US| WNBA PPV ⁽ᴮᴷ⁾"
+   ]
+  },
+  {
+   "name": "US| WNBA TEAM PPV",
+   "groups": [
+    "US| WNBA TEAM PPV"
+   ]
+  },
+  {
+   "name": "US| AT&T RAW 60fps",
+   "groups": [
+    "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| TV cɪty RAW 60fps",
+   "groups": [
+    "US| TV ᶜᶦᵗʸ ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| TV RAW 60fps",
+   "groups": [
+    "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+   ]
+  },
+  {
+   "name": "US| DISNEY+ PPV VIP",
+   "groups": [
+    "US| DISNEY+ PPV VIP"
+   ]
+  },
+  {
+   "name": "US| FUBO PPV VIP",
+   "groups": [
+    "US| FUBO PPV VIP"
+   ]
+  },
+  {
+   "name": "US| NCAA MARCH MADNESS VIP",
+   "groups": [
+    "US| NCAA MARCH MADNESS VIP"
+   ]
+  },
+  {
+   "name": "US| FOX ONE PPV VIP",
+   "groups": [
+    "US| FOX ONE PPV VIP"
+   ]
+  },
+  {
+   "name": "4K| UHD 3840P",
+   "groups": [
+    "4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ"
+   ]
+  },
+  {
+   "name": "4K| RELAX UHD 3840P ☼",
+   "groups": [
+    "4K| RELAX ᵁᴴᴰ ³⁸⁴⁰ᴾ ☼"
+   ]
+  },
+  {
+   "name": "RX| RELAX 4K ☼",
+   "groups": [
+    "RX| RELAX 4K ☼"
+   ]
+  },
+  {
+   "name": "4K| 24/7 UHD 3840P",
+   "groups": [
+    "4K| 24/7 ᵁᴴᴰ ³⁸⁴⁰ᴾ"
+   ]
+  },
+  {
+   "name": "WT| WORLD CRICKET",
+   "groups": [
+    "WT| WORLD CRICKET"
+   ]
+  },
+  {
+   "name": "HR| HORSE RACING HD/4K",
+   "groups": [
+    "HR| HORSE RACING HD/4K"
+   ]
+  },
+  {
+   "name": "TS| TENNIS TV PPV",
+   "groups": [
+    "TS| TENNIS TV PPV"
+   ]
+  },
+  {
+   "name": "TS| TENNIS LIVE",
+   "groups": [
+    "TS| TENNIS LIVE"
+   ]
+  },
+  {
+   "name": "8K| SPORT ON AIR 8K",
+   "groups": [
+    "8K| SPORT ON AIR ⁸ᴷ"
+   ]
+  }
+ ],
+ "otherGroups": "hide"
+}
