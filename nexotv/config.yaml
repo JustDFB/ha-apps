@@ -1,0 +1,20 @@
+name: NexoTV
+version: "3.6.0"
+slug: nexotv
+description: Self hosted NexoTV live TV addon for Stremio and Nuvio
+url: https://github.com/joaosavi/nexotv
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+ports:
+  7000/tcp: 7010
+ports_description:
+  7000/tcp: NexoTV web and addon port
+webui: http://[HOST]:[PORT:7000]/configure
+watchdog: http://[HOST]:[PORT:7000]/health
+options:
+  debug: false
+schema:
+  debug: bool
