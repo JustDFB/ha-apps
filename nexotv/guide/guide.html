@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<title>TV Guide</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #171a21; --line: #262a33; --text: #e8eaf0;
+    --muted: #8b91a0; --accent: #5b8cff; --accent-soft: rgba(91,140,255,.16);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: rgba(15,17,21,.96);
+    backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+    padding: max(10px, env(safe-area-inset-top)) 12px 10px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  h1 { font-size: 18px; margin: 0; letter-spacing: .2px; }
+  .meta { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .controls { display: flex; gap: 8px; margin-top: 10px; }
+  input, select { background: var(--panel); color: var(--text); border: 1px solid var(--line);
+    border-radius: 10px; padding: 9px 11px; font-size: 15px; min-width: 0; }
+  input { flex: 1; }
+  select { flex: 0 1 42%; }
+  .chips { display: flex; gap: 6px; overflow-x: auto; margin-top: 8px; padding-bottom: 2px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: 0 0 auto; border: 1px solid var(--line); background: var(--panel); color: var(--muted);
+    border-radius: 999px; padding: 5px 11px; font-size: 13px; cursor: pointer; }
+  .chip.on { background: var(--accent-soft); color: var(--text); border-color: var(--accent); }
+  main { padding: 6px 0 40px; }
+  .group { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .6px;
+    padding: 14px 14px 6px; }
+  .row { display: grid; grid-template-columns: 46px 1fr; gap: 10px; padding: 10px 12px;
+    border-bottom: 1px solid var(--line); cursor: pointer; }
+  .row:active { background: var(--panel); }
+  .logo { width: 46px; height: 46px; border-radius: 8px; background: var(--panel);
+    object-fit: contain; padding: 4px; }
+  .logo.blank { display: flex; align-items: center; justify-content: center; color: var(--muted);
+    font-size: 11px; font-weight: 600; padding: 0; }
+  .name { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .now { font-weight: 600; margin-top: 1px; }
+  .now .t { font-weight: 400; color: var(--muted); font-size: 12px; margin-left: 4px; }
+  .bar { height: 3px; background: var(--line); border-radius: 2px; margin: 6px 0 5px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .next { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .more { grid-column: 1 / -1; display: none; margin-top: 4px; }
+  .row.open .more { display: block; }
+  .desc { color: #c3c7d1; font-size: 13px; margin: 2px 0 8px; }
+  .up { display: grid; grid-template-columns: 62px 1fr; gap: 6px; font-size: 13px; padding: 3px 0; }
+  .up b { color: var(--muted); font-weight: 500; }
+  mark { background: rgba(255,214,10,.28); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .empty, .err { text-align: center; color: var(--muted); padding: 50px 20px; }
+  .err { color: #ff8a80; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>TV Guide</h1>
+    <span class="meta" id="meta">Loading…</span>
+  </div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search channel or show" autocomplete="off">
+    <select id="group"><option value="">All groups</option></select>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main id="list"><div class="empty">Loading the guide…</div></main>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const state = { channels: [], q: '', group: '', region: '', open: new Set() };
+  const REGIONS = ['AU', 'NZ', 'UK', 'US'];
+  const fmt = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' });
+  const t = (ms) => fmt.format(new Date(ms)).replace(' ', '').toLowerCase();
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const clean = (s) => String(s || '').normalize('NFKC').replace(/\s+/g, ' ').trim();
+  const hl = (s) => {
+    const safe = esc(s);
+    if (!state.q) return safe;
+    const re = new RegExp('(' + state.q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+    return safe.replace(re, '<mark>$1</mark>');
+  };
+
+  function load() {
+    fetch('guide.json', { cache: 'no-store' })
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then((d) => {
+        state.channels = d.channels.map((c) => ({ ...c, n: clean(c.n), g: clean(c.g) }));
+        buildGroups();
+        render();
+      })
+      .catch((e) => { $('list').innerHTML = '<div class="err">Couldn\'t load the guide (' + esc(e.message) + ').</div>'; $('meta').textContent = ''; });
+  }
+
+  function buildGroups() {
+    const groups = [...new Set(state.channels.map((c) => c.g))];
+    const sel = $('group');
+    const keep = sel.value;
+    sel.innerHTML = '<option value="">All groups</option>' + groups.map((g) => '<option>' + esc(g) + '</option>').join('');
+    sel.value = groups.includes(keep) ? keep : '';
+    $('chips').innerHTML = ['All'].concat(REGIONS).map((r) =>
+      '<button class="chip' + ((r === 'All' ? '' : r) === state.region ? ' on' : '') + '" data-r="' + (r === 'All' ? '' : r) + '">' + r + '</button>').join('');
+  }
+
+  function current(c, now) {
+    const progs = c.p.filter((p) => p[1] > now);
+    return { cur: progs.find((p) => p[0] <= now), list: progs };
+  }
+
+  function render() {
+    const now = Date.now();
+    const q = state.q.toLowerCase();
+    let shown = 0;
+    let html = '';
+    let lastGroup = null;
+    for (const c of state.channels) {
+      if (state.group && c.g !== state.group) continue;
+      if (state.region && !c.g.startsWith(state.region + '|')) continue;
+      const { cur, list } = current(c, now);
+      if (!list.length) continue;
+      if (q && !c.n.toLowerCase().includes(q) && !list.some((p) => p[2].toLowerCase().includes(q))) continue;
+      shown++;
+      if (c.g !== lastGroup) { html += '<div class="group">' + esc(c.g) + '</div>'; lastGroup = c.g; }
+      const nowP = cur || list[0];
+      const nextP = cur ? list[1] : list[1];
+      const pct = cur ? Math.min(100, Math.max(0, (now - cur[0]) / (cur[1] - cur[0]) * 100)) : 0;
+      const initials = esc(c.n.replace(/^[A-Z]+:\s*/, '').slice(0, 3));
+      const logo = c.l ? '<img class="logo" loading="lazy" src="' + esc(c.l) + '" alt="" onerror="this.replaceWith(Object.assign(document.createElement(\'div\'),{className:\'logo blank\',textContent:\'' + initials + '\'}))">'
+                       : '<div class="logo blank">' + initials + '</div>';
+      const ups = list.slice(cur ? 1 : 0).map((p) => '<div class="up"><b>' + t(p[0]) + '</b><span>' + hl(p[2]) + '</span></div>').join('');
+      html += '<div class="row' + (state.open.has(c.id) ? ' open' : '') + '" data-id="' + esc(c.id) + '">' + logo +
+        '<div><div class="name">' + hl(c.n) + '</div>' +
+        '<div class="now">' + (cur ? '' : 'Next: ') + hl(nowP[2] || 'No title') + '<span class="t">' + t(nowP[0]) + ' to ' + t(nowP[1]) + '</span></div>' +
+        (cur ? '<div class="bar"><i style="width:' + pct.toFixed(1) + '%"></i></div>' : '') +
+        (nextP ? '<div class="next">' + (cur ? 'Next ' + t(nextP[0]) + ': ' : 'Then ' + t(nextP[0]) + ': ') + hl(nextP[2]) + '</div>' : '') +
+        '</div><div class="more">' + (nowP[3] ? '<div class="desc">' + esc(nowP[3]) + '</div>' : '') + ups + '</div></div>';
+    }
+    $('list').innerHTML = html || '<div class="empty">Nothing matches.</div>';
+    $('meta').textContent = shown + ' channels · ' + t(now);
+  }
+
+  let timer;
+  $('q').addEventListener('input', (e) => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
+  $('group').addEventListener('change', (e) => { state.group = e.target.value; render(); window.scrollTo(0, 0); });
+  $('chips').addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    state.region = b.dataset.r; state.group = ''; $('group').value = '';
+    document.querySelectorAll('.chip').forEach((x) => x.classList.toggle('on', x === b));
+    render(); window.scrollTo(0, 0);
+  });
+  $('list').addEventListener('click', (e) => {
+    const row = e.target.closest('.row'); if (!row) return;
+    const id = row.dataset.id;
+    state.open.has(id) ? state.open.delete(id) : state.open.add(id);
+    row.classList.toggle('open');
+  });
+  setInterval(render, 60000);
+  setInterval(load, 15 * 60000);
+  load();
+})();
+</script>
+</body>
+</html>
