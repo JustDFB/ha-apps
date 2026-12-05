@@ -1,8 +1,8 @@
 name: Nuvio Web
-version: "1.0.41.0"
+version: "1.0.41.1"
 slug: nuvioweb
 description: Unofficial Nuvio web client (signs in to your Nuvio account; same addons, library and progress)
-url: https://github.com/orochibraru/nuvio-web
+url: https://github.com/zedensix/nuvio-web
 arch:
   - amd64
   - aarch64
