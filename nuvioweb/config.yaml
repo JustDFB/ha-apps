@@ -1,0 +1,21 @@
+name: Nuvio Web
+version: "1.0.41.0"
+slug: nuvioweb
+description: Unofficial Nuvio web client (signs in to your Nuvio account; same addons, library and progress)
+url: https://github.com/orochibraru/nuvio-web
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+ports:
+  3000/tcp: 7020
+ports_description:
+  3000/tcp: Nuvio Web port
+webui: http://[HOST]:[PORT:3000]/
+watchdog: http://[HOST]:[PORT:3000]/api/health
+options:
+  origin: https://nuvio.dbjb.com.au
+schema:
+  origin: url
